@@ -1,0 +1,155 @@
+Year	Region	Province	City	Conty	Site	Treatment	Abundance of toxigeinic fungi  μg/kg
+2021	HHRB	Shandong Province	Linyi City	Junan County S1	1	CK	4.91
+2021	HHRB	Hebei Province	Tangshan City	Luanzhou City S1	2	CK	29.6
+2021	HHRB	Henan Province	Zhumadian City	Zhengyang County	3	CK	260.13
+2021	YRB	Jiangsu Province	Suqian City	Siyang County S1	4	CK	14.34
+2021	HHRB	Anhui Province	Hefei City	Feidong County S1	5	CK	10.52
+2021	SR	Guangdong Province	Zhanjiang City	Suixi County	6	CK	25.32
+2021	SR	Fujian Province	Nanping City	Yanping District	7	CK	115.57
+2022	HHRB	Henan Province	Kaifeng City	Xiangfu District	8	CK	27.47
+2022	YRB	Jiangsu Province	Lianyungang City	Ganyu District	9	CK	6.79
+2022	NR	Jilin Province	Songyuan City	Fuyu City	10	CK	1.83
+2022	NR	Jilin Province	Baicheng City	Tongyu County S1	11	CK	11.26
+2022	HHRB	Shandong Province	Linyi City	Junan County S2	12	CK	10.2
+2022	YRB	Hubei Province	Xiaogan City	Dawu County S1	13	CK	261.63
+2022	HHRB	Anhui Province	Hefei City	Feidong County S2	14	CK	7.85
+2022	YRB	Jiangsu Province	Suqian City	Siyang County S2	15	CK	1.57
+2022	HHRB	Hebei Province	Tangshan City	Luanzhou County	16	CK	50.74
+2022	YRB	Sichuan Province	Nanchong City	Nanbu County S1	17	CK	15.7
+2022	SR	Guangdong Province	Maoming City	Dianbai District S1	18	CK	6.28
+2022	HHRB	Shandong Province	Weifang City	Changle County	19	CK	2.75
+2022	HHRB	Shandong Province	Liaocheng City	Gaotang County S1	20	CK	2.35
+2022	SR	Fujian Province	Fuzhou City	Pingtan County S1	21	CK	60.16
+2022	YRB	Sichuan Province	Nanchong City	Langzhong City	22	CK	49.72
+2022	YRB	Hubei Province	Huanggang City	Hong'an County	23	CK	14.72
+2022	SR	Fujian Province	Zhangzhou City	Zhangpu County	24	CK	32.69
+2022	YRB	Sichuan Province	Chengdu City	Jintang County	25	CK	46.31
+2022	YRB	Hubei Province	Xiangyang City	Xiangzhou District S1	26	CK	39.24
+2022	HHRB	Shandong Province	Yantai City	Muping District S1	27	CK	8.36
+2022	NR	Liaoning Province	Fuxin City	Zhangwu County	28	CK	2.35
+2022	SR	Guangxi Zhuang Autonomous Region	Guilin City	Quanzhou County	29	CK	226.27
+2022	YRB	Hubei Province	Huanggang City	Macheng City	30	CK	155.5
+2022	NR	Liaoning Province	Huludao City	Xingcheng City S1	31	CK	1.29
+2022	YRB	Jiangxi Province	Yichun City	Fengcheng City	32	CK	6.28
+2022	NR	Liaoning Province	Huludao City	Suizhong County	33	CK	2.35
+2022	HHRB	Shandong Province	Weihai City	Wendeng District	34	CK	3.92
+2022	SR	Guangxi Zhuang Autonomous Region	Guigang City	Guiping City S1	35	CK	58.04
+2022	YRB	Jiangxi Province	Yichun City	Zhangshu City S1	36	CK	37.56
+2022	YRB	Hubei Province	Wuhan City	Xinzhou District	37	CK	38.56
+2022	YRB	Sichuan Province	Nanchong City	Nanbu County S2	38	CK	18.05
+2022	SR	Fujian Province	Quanzhou City	Jinjiang City	39	CK	3.92
+2022	SR	Guangdong Province	Zhanjiang City	Xuwen County	40	CK	98.61
+2023	NR	Jilin Province	Baicheng City	Tongyu County S2	41	CK	1.74
+2023	NR	Liaoning Province	Huludao City	Xingcheng City S2	42	CK	27.47
+2023	NR	Xinjiang Uygur Autonomous Region	Tacheng Prefecture	Shawan City	43	CK	94.18
+2023	NR	Xinjiang Uygur Autonomous Region	Ili Kazakh Autonomous Prefecture	Yili City	44	CK	31.39
+2023	HHRB	Hebei Province	Tangshan City	Luanzhou City S2	45	CK	1.74
+2023	HHRB	Hebei Province	Handan City	Daming County	46	CK	133.42
+2023	HHRB	Hebei Province	Shijiazhuang City	Xinle City	47	CK	72.6
+2023	HHRB	Henan Province	Zhumadian City	Yicheng District	48	CK	115.98
+2023	HHRB	Henan Province	Zhumadian City	Pingyu County	49	CK	103.56
+2023	HHRB	Shandong Province	Yantai City	Muping District S2	50	CK	4.36
+2023	HHRB	Shandong Province	Yantai City	Laiyang City	51	CK	16.57
+2023	HHRB	Shandong Province	Yantai City	Zhaoyuan County	52	CK	85.95
+2023	HHRB	Shandong Province	Linyi City	Junan County S3	53	CK	78.48
+2023	HHRB	Shandong Province	Heze City	Cao County	54	CK	8.72
+2023	HHRB	Shandong Province	Jining City	Sishui County	55	CK	2.62
+2023	YRB	Jiangsu Province	Xuzhou City	Xinyi City	56	CK	52.98
+2023	YRB	Jiangsu Province	Suqian City	Siyang County S3	57	CK	53.82
+2023	HHRB	Anhui Province	Bengbu City	Guzhen County	58	CK	125.57
+2023	YRB	Jiangxi Province	Yichun City	Zhangshu City S2	59	CK	137.46
+2023	YRB	Hubei Province	Xiangyang City	Xiangzhou District S2	60	CK	66.71
+2023	YRB	Hubei Province	Xiaogan City	Dawu County S2	61	CK	33.36
+2023	YRB	Hubei Province	Jingmen City	Zhongxiang City	62	CK	71.64
+2023	YRB	Sichuan Province	Yibin City	Xuzhou District	63	CK	127.89
+2023	YRB	Sichuan Province	Mianyang City	Santai County	64	CK	69.87
+2023	YRB	Sichuan Province	Nanchong City	Nanbu County S3	65	CK	204.06
+2023	SR	Guangdong Province	Maoming City	Dianbai District S2	66	CK	243.3
+2023	SR	Guangxi Zhuang Autonomous Region	Guigang City	Guiping City S2	67	CK	48.3
+2023	SR	Fujian Province	Fuzhou City	Fuqing City	68	CK	64.92
+2023	SR	Fujian Province	Fuzhou City	Pingtan County S2	69	CK	54.94
+2023	SR	Fujian Province	Quanzhou City	Hui'an County	70	CK	47.09
+2023	HHRB	Hebei Province	Shijiazhuang City	Luquan District	71	CK	6.1
+2023	HHRB	Shandong Province	Liaocheng City	Gaotang County S2	72	CK	6.1
+2023	HHRB	Shandong Province	Liaocheng City	Guan County	73	CK	6.98
+2023	HHRB	Shandong Province	Qingdao City	Laixi City	74	CK	23.55
+2023	HHRB	Henan Province	Kaifeng City	Lankao County S1	75	CK	23.55
+2023	HHRB	Henan Province	Kaifeng City	Lankao County S2	76	CK	5.89
+2023	YRB	Hubei Province	Wuhan City	Wuchang District	77	CK	68.67
+2021	HHRB	Shandong Province	Linyi City	Junan County S1	1	ARC	1.6
+2021	HHRB	Hebei Province	Tangshan City	Luanzhou City S1	2	ARC	12.62
+2021	HHRB	Henan Province	Zhumadian City	Zhengyang County	3	ARC	9.13
+2021	YRB	Jiangsu Province	Suqian City	Siyang County S1	4	ARC	6.35
+2021	HHRB	Anhui Province	Hefei City	Feidong County S1	5	ARC	3.65
+2021	SR	Guangdong Province	Zhanjiang City	Suixi County	6	ARC	3.28
+2021	SR	Fujian Province	Nanping City	Yanping District	7	ARC	39.43
+2022	HHRB	Henan Province	Kaifeng City	Xiangfu District	8	ARC	11.77
+2022	YRB	Jiangsu Province	Lianyungang City	Ganyu District	9	ARC	2.39
+2022	NR	Jilin Province	Songyuan City	Fuyu City	10	ARC	0.78
+2022	NR	Jilin Province	Baicheng City	Tongyu County S1	11	ARC	6.55
+2022	HHRB	Shandong Province	Linyi City	Junan County S2	12	ARC	2.35
+2022	YRB	Hubei Province	Xiaogan City	Dawu County S1	13	ARC	116.84
+2022	HHRB	Anhui Province	Hefei City	Feidong County S2	14	ARC	1.04
+2022	YRB	Jiangsu Province	Suqian City	Siyang County S2	15	ARC	0.26
+2022	HHRB	Hebei Province	Tangshan City	Luanzhou County	16	ARC	0.79
+2022	YRB	Sichuan Province	Nanchong City	Nanbu County S1	17	ARC	3.92
+2022	SR	Guangdong Province	Maoming City	Dianbai District S1	18	ARC	4.65
+2022	HHRB	Shandong Province	Weifang City	Changle County	19	ARC	1.18
+2022	HHRB	Shandong Province	Liaocheng City	Gaotang County S1	20	ARC	0.78
+2022	SR	Fujian Province	Fuzhou City	Pingtan County S1	21	ARC	6.28
+2022	YRB	Sichuan Province	Nanchong City	Langzhong City	22	ARC	2.64
+2022	YRB	Hubei Province	Huanggang City	Hong'an County	23	ARC	6.87
+2022	SR	Fujian Province	Zhangzhou City	Zhangpu County	24	ARC	5.23
+2022	YRB	Sichuan Province	Chengdu City	Jintang County	25	ARC	10.54
+2022	YRB	Hubei Province	Xiangyang City	Xiangzhou District S1	26	ARC	4.29
+2022	HHRB	Shandong Province	Yantai City	Muping District S1	27	ARC	2.61
+2022	NR	Liaoning Province	Fuxin City	Zhangwu County	28	ARC	1.05
+2022	SR	Guangxi Zhuang Autonomous Region	Guilin City	Quanzhou County	29	ARC	16.97
+2022	YRB	Hubei Province	Huanggang City	Macheng City	30	ARC	74.56
+2022	NR	Liaoning Province	Huludao City	Xingcheng City S1	31	ARC	0.26
+2022	YRB	Jiangxi Province	Yichun City	Fengcheng City	32	ARC	2.78
+2022	NR	Liaoning Province	Huludao City	Suizhong County	33	ARC	0.4
+2022	HHRB	Shandong Province	Weihai City	Wendeng District	34	ARC	2.37
+2022	SR	Guangxi Zhuang Autonomous Region	Guigang City	Guiping City S1	35	ARC	18.58
+2022	YRB	Jiangxi Province	Yichun City	Zhangshu City S1	36	ARC	13.13
+2022	YRB	Hubei Province	Wuhan City	Xinzhou District	37	ARC	23.57
+2022	YRB	Sichuan Province	Nanchong City	Nanbu County S2	38	ARC	4.71
+2022	SR	Fujian Province	Quanzhou City	Jinjiang City	39	ARC	1.57
+2022	SR	Guangdong Province	Zhanjiang City	Xuwen County	40	ARC	10.61
+2023	NR	Jilin Province	Baicheng City	Tongyu County S2	41	ARC	0.87
+2023	NR	Liaoning Province	Huludao City	Xingcheng City S2	42	ARC	1.96
+2023	NR	Xinjiang Uygur Autonomous Region	Tacheng Prefecture	Shawan City	43	ARC	39.24
+2023	NR	Xinjiang Uygur Autonomous Region	Ili Kazakh Autonomous Prefecture	Yili City	44	ARC	15.7
+2023	HHRB	Hebei Province	Tangshan City	Luanzhou City S2	45	ARC	0.87
+2023	HHRB	Hebei Province	Handan City	Daming County	46	ARC	15.7
+2023	HHRB	Hebei Province	Shijiazhuang City	Xinle City	47	ARC	37.28
+2023	HHRB	Henan Province	Zhumadian City	Yicheng District	48	ARC	24.68
+2023	HHRB	Henan Province	Zhumadian City	Pingyu County	49	ARC	16.77
+2023	HHRB	Shandong Province	Yantai City	Muping District S2	50	ARC	1.74
+2023	HHRB	Shandong Province	Yantai City	Laiyang City	51	ARC	3.49
+2023	HHRB	Shandong Province	Yantai City	Zhaoyuan County	52	ARC	13.64
+2023	HHRB	Shandong Province	Linyi City	Junan County S3	53	ARC	15.7
+2023	HHRB	Shandong Province	Heze City	Cao County	54	ARC	1.74
+2023	HHRB	Shandong Province	Jining City	Sishui County	55	ARC	0.87
+2023	YRB	Jiangsu Province	Xuzhou City	Xinyi City	56	ARC	1.96
+2023	YRB	Jiangsu Province	Suqian City	Siyang County S3	57	ARC	17.94
+2023	HHRB	Anhui Province	Bengbu City	Guzhen County	58	ARC	70.64
+2023	YRB	Jiangxi Province	Yichun City	Zhangshu City S2	59	ARC	85.77
+2023	YRB	Hubei Province	Xiangyang City	Xiangzhou District S2	60	ARC	43.17
+2023	YRB	Hubei Province	Xiaogan City	Dawu County S2	61	ARC	15.7
+2023	YRB	Hubei Province	Jingmen City	Zhongxiang City	62	ARC	42.66
+2023	YRB	Sichuan Province	Yibin City	Xuzhou District	63	ARC	57.69
+2023	YRB	Sichuan Province	Mianyang City	Santai County	64	ARC	11.65
+2023	YRB	Sichuan Province	Nanchong City	Nanbu County S3	65	ARC	54.94
+2023	SR	Guangdong Province	Maoming City	Dianbai District S2	66	ARC	70.64
+2023	SR	Guangxi Zhuang Autonomous Region	Guigang City	Guiping City S2	67	ARC	19.32
+2023	SR	Fujian Province	Fuzhou City	Fuqing City	68	ARC	3.54
+2023	SR	Fujian Province	Fuzhou City	Pingtan County S2	69	ARC	3.92
+2023	SR	Fujian Province	Quanzhou City	Hui'an County	70	ARC	35.32
+2023	HHRB	Hebei Province	Shijiazhuang City	Luquan District	71	ARC	3.49
+2023	HHRB	Shandong Province	Liaocheng City	Gaotang County S2	72	ARC	0.87
+2023	HHRB	Shandong Province	Liaocheng City	Guan County	73	ARC	2.62
+2023	HHRB	Shandong Province	Qingdao City	Laixi City	74	ARC	7.85
+2023	HHRB	Henan Province	Kaifeng City	Lankao County S1	75	ARC	1.96
+2023	HHRB	Henan Province	Kaifeng City	Lankao County S2	76	ARC	1.96
+2023	YRB	Hubei Province	Wuhan City	Wuchang District	77	ARC	13.73

@@ -1,0 +1,13 @@
+GOID	Process	Pvalue	Count
+1	protein import into mitochondrial inner membrane	0.000649555	2
+2	regulation of transcription from RNA polymerase II promoter	0.001030862	5
+3	ethanol oxidation	0.001915734	2
+4	histone lysine methylation	0.001915734	2
+5	DNA repair	0.002533665	7
+6	unsaturated fatty acid biosynthetic process	0.003766854	2
+7	protein import into mitochondrial matrix	0.003766854	2
+8	phospholipid catabolic process	0.003766854	2
+9	DNA metabolic process	0.003766854	2
+10	proteolysis	0.004934139	9
+11	biosynthetic process	0.005207002	7
+12	long-chain fatty acid biosynthetic process	0.006172437	2

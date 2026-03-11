@@ -1,0 +1,15 @@
+Number	ClassI
+581	Lipids and lipid-like molecules
+309	Organic acids and derivatives
+260	Organic oxygen compounds
+235	Organoheterocyclic compounds
+218	Phenylpropanoids and polyketides
+121	Benzenoids
+31	Nucleosides, nucleotides, and analogues
+25	Alkaloids and derivatives
+18	Lignans, neolignans and related compounds
+11	Organohalogen compounds
+9	Organosulfur compounds
+7	Organic nitrogen compounds
+2	Hydrocarbon derivatives
+1	Organophosphorus compounds

@@ -1,0 +1,25 @@
+GOID	Process	Pvalue	Count
+1	sterol 14alpha-demethylase 	0.000176013	4
+2	lysophospholipase 	0.001531758	3
+3	malate dehydrogenase 	0.013309032	2
+4	oryzin 	0.013309032	2
+5	U6 snRNA-associated Sm-like protein LSm3	0.013309032	2
+6	large subunit ribosomal protein L37Ae	0.013309032	2
+7	protein transport protein SEC13	0.013309032	2
+8	sphingolipid C9-methyltransferase 	0.013309032	2
+9	DNA polymerase gamma 1 	0.013309032	2
+10	Pin2-interacting protein X1	0.013309032	2
+11	translation initiation factor 1	0.013309032	2
+12	DCN1-like protein 1/2	0.013309032	2
+13	vacuolar protein 8	0.013309032	2
+14	U3 small nucleolar RNA-associated protein 24	0.013309032	2
+15	serine-protein kinase ATM 	0.013309032	2
+16	sorting nexin-8	0.013309032	2
+17	small nuclear ribonucleoprotein D2	0.013309032	2
+18	transitional endoplasmic reticulum ATPase	0.013309032	2
+19	anamorsin	0.013309032	2
+20	tripeptidyl-peptidase I 	0.023418395	3
+21	branched-chain amino acid aminotransferase 	0.023418395	3
+22	acetolactate synthase I/II/III large subunit 	0.036863581	2
+23	S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase 	0.036863581	2
+24	V-type H+-transporting ATPase 16kDa proteolipid subunit	0.036863581	2
